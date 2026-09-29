@@ -1,0 +1,43 @@
+{
+  "name": "Twitch Unfollowr",
+  "description": "The most intuitive and powerful Twitch unfollow tool. Bulk unfollow with confidence using our advanced interface with previews, confirmations, and safety features.",
+  "version": "1.0.0",
+  "author": {
+    "name": "zeldxh",
+    "email": "783613+zeldxh@users.noreply.github.com",
+    "url": "https://github.com/zeldxh"
+  },
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["https://*.twitch.tv/*"],
+  "background": {
+    "service_worker": "src/background/background.js"
+  },
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/icon.png",
+      "48": "assets/icon.png",
+      "128": "assets/icon.png"
+    },
+    "default_title": "unfollowr",
+    "default_popup": "src/popup/popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["src/content/script.js", "src/content/style.css"],
+      "matches": ["https://*.twitch.tv/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.twitch.tv/*"],
+      "js": ["src/content/script.js"],
+      "css": ["src/content/style.css"]
+    }
+  ],
+  "manifest_version": 3
+}
