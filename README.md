@@ -1,4 +1,4 @@
-# unfollowr
+# unf
 
 Chrome extension to manage Twitch follows: bulk unfollow with preview, confirmations, and progress tracking.
 
