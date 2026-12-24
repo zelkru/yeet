@@ -1,4 +1,4 @@
-// ===== TWITCH UNFOLLOW PRO - MAIN SCRIPT =====
+// ===== YEET - MAIN SCRIPT =====
 // A completely redesigned, intuitive and safe unfollow management system
 
 class TwitchUnfollowManager {
@@ -19,7 +19,7 @@ class TwitchUnfollowManager {
 
     async initialize() {
         try {
-            console.log('🚀 Initializing Twitch Unfollow Pro...');
+            console.log('🚀 Initializing yeet...');
             
             // Wait for page to be ready
             await this.waitForPageReady();
@@ -39,10 +39,10 @@ class TwitchUnfollowManager {
             // Load any saved data
             await this.loadSavedData();
             
-            console.log('✅ Twitch Unfollow Pro initialized successfully!');
+            console.log('✅ yeet initialized successfully!');
             
         } catch (error) {
-            console.error('❌ Error initializing Follow Manager:', error);
+            console.error('❌ Error initializing yeet:', error);
             this.showError('Failed to initialize. Please refresh the page and try again.');
         }
     }
@@ -105,7 +105,7 @@ class TwitchUnfollowManager {
                         <!-- Step 1: Analysis -->
                         <div class="step-content active" id="step1">
                             <div class="analysis-section">
-                                <div class="analysis-icon" aria-hidden="true">—</div>
+                                <div class="analysis-icon" aria-hidden="true">1</div>
                                 <h2 class="analysis-title">Analyze Your Follows</h2>
                                 <p class="analysis-description">
                                     We'll scan your Twitch following list to identify all channels you're currently following. 
@@ -161,7 +161,7 @@ class TwitchUnfollowManager {
                         <!-- Step 3: Preview -->
                         <div class="step-content" id="step3">
                             <div class="preview-section">
-                                <div class="preview-icon" aria-hidden="true">—</div>
+                                <div class="preview-icon" aria-hidden="true">3</div>
                                 <h2 class="preview-title">Preview Actions</h2>
                                 <p class="preview-description">
                                     Review what will happen before we make any changes. 
@@ -192,7 +192,7 @@ class TwitchUnfollowManager {
                         <!-- Step 4: Execution -->
                         <div class="step-content" id="step4">
                             <div class="execution-section">
-                                <div class="execution-icon" aria-hidden="true">—</div>
+                                <div class="execution-icon" aria-hidden="true">4</div>
                                 <h2 class="execution-title">Executing Changes</h2>
                                 <p class="execution-description">
                                     We're now processing your unfollow requests. 

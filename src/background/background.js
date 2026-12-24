@@ -1,10 +1,10 @@
-// ===== BACKGROUND SCRIPT FOR TWITCH UNFOLLOW PRO =====
+// ===== BACKGROUND SCRIPT FOR YEET =====
 // Handles extension icon clicks and tab management
 
 class BackgroundManager {
     constructor() {
         this.setupEventListeners();
-        console.log('🚀 Twitch Unfollow Pro: Background script initialized');
+        console.log('🚀 yeet: Background script initialized');
     }
 
     setupEventListeners() {
@@ -263,7 +263,7 @@ new BackgroundManager();
 
 // Handle installation
 chrome.runtime.onInstalled.addListener((details) => {
-            console.log('🚀 Twitch Unfollow Pro installed:', details.reason);
+            console.log('🚀 yeet installed:', details.reason);
     
     if (details.reason === 'install') {
         // First time installation
@@ -288,5 +288,5 @@ chrome.runtime.onInstalled.addListener((details) => {
 
 // Handle extension startup
 chrome.runtime.onStartup.addListener(() => {
-    console.log('🚀 Twitch Unfollow Pro started');
+    console.log('🚀 yeet started');
 });

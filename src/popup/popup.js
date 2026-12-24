@@ -1,4 +1,4 @@
-// Popup functionality for Twitch Unfollow Pro
+// Popup functionality for yeet
 class PopupManager {
     constructor() {
         this.initializeElements();
@@ -105,7 +105,7 @@ class PopupManager {
                 'analysisHistory'
             ]);
             
-            let statsMessage = 'Follow Manager Statistics\n\n';
+            let statsMessage = 'yeet statistics\n\n';
             
             if (data.totalChannels) {
                 statsMessage += `Total channels analyzed: ${data.totalChannels}\n`;

@@ -1,4 +1,4 @@
-// ===== HTML INJECTION FOR TWITCH UNFOLLOW PRO =====
+// ===== HTML INJECTION FOR YEET =====
 // This file handles the injection of the modern interface into Twitch pages
 
 class InterfaceInjector {
@@ -204,7 +204,7 @@ class InterfaceInjector {
             cursor: pointer;
         `;
         errorDiv.innerHTML = `
-            <strong>Twitch Follow Manager Error:</strong><br>
+            <strong>yeet error:</strong><br>
             ${error.message}
             <br><br>
             <small>Click to dismiss</small>
@@ -279,7 +279,7 @@ class PageChangeObserver {
 // Initialize everything
 (async () => {
     try {
-        console.log('Twitch Unfollow Pro: Starting interface injection...');
+        console.log('yeet: Starting interface injection...');
         
         // Initialize the interface injector
         new InterfaceInjector();
@@ -287,9 +287,9 @@ class PageChangeObserver {
         // Initialize the page change observer
         new PageChangeObserver();
         
-        console.log('Twitch Unfollow Pro: Interface injection system ready');
+        console.log('yeet: Interface injection system ready');
         
     } catch (error) {
-        console.error('Twitch Unfollow Pro: Critical error during initialization:', error);
+        console.error('yeet: Critical error during initialization:', error);
     }
 })();
