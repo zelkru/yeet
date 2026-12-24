@@ -76,7 +76,7 @@ class TwitchUnfollowManager {
                     <!-- Header -->
                     <div class="follow-manager-header">
                         <button class="close-button" id="closeButton" aria-label="Close">×</button>
-                        <h1 class="follow-manager-title">unfollowr</h1>
+                        <h1 class="follow-manager-title">yeet</h1>
                         <p class="follow-manager-subtitle">Manage your follows safely & efficiently</p>
                     </div>
 
